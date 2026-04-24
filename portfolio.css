@@ -1,0 +1,183 @@
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+:root {
+    --bg: #fffaf6;
+    /* page background */
+    --text: #1f1f1f;
+    /* primary text */
+    --muted: #646b73;
+    /* secondary text */
+
+    --card: #ffffff;
+    /* card background */
+    --card-shadow: 0 6px 20px rgba(0, 0, 0, .06);
+
+    --brand-1: #6b5bff;
+    /* purple (primary) */
+    --brand-2: #ff8a34;
+    /* orange */
+    --brand-3: #00c2a8;
+    /* teal */
+    --brand-4: #ffd84d;
+    /* yellow */
+
+    --link: #5a3bff;
+    --link-hover: #4028d9;
+
+    --focus: #111;
+    /* high-contrast focus outline */
+}
+
+body {
+    font-family: ui-rounded, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Apple Color Emoji", "Segoe UI Emoji", sans-serif;
+    color: var(--text);
+    line-height: 1.65;
+    background:
+        radial-gradient(1200px 600px at -10% -10%, #ffe9e0 0%, transparent 55%),
+        radial-gradient(1200px 600px at 110% 110%, #e6fbff 0%, transparent 55%),
+        var(--bg);
+}
+
+.two-col {
+    display: flex;
+    gap: 1.25rem;
+    align-items: flex-start;
+    background: var(--card);
+    border-radius: 18px;
+    box-shadow: var(--card-shadow);
+    padding: 1.25rem;
+}
+
+.two-col img {
+    max-width: 240px;
+    border-radius: 14px;
+    outline: 6px solid #ffffff;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, .10);
+}
+
+.two-col h2 {
+    margin-top: 0;
+}
+
+@media (max-width: 780px) {
+    .two-col {
+        flex-direction: column;
+    }
+}
+
+.card {
+    background: var(--card);
+    border-radius: 18px;
+    box-shadow: var(--card-shadow);
+    padding: 1.25rem;
+}
+
+.badge {
+    display: inline-block;
+    padding: 0.2rem 0.55rem;
+    border-radius: 45px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    margin-left: 0.35rem;
+}
+
+.badge--art {
+    background: #ffe9ef;
+    color: #a2002d;
+}
+
+.badge--code {
+    background: #eaf0ff;
+    color: #2436c9;
+}
+
+.badge--design {
+    background: #fff3d6;
+    color: #9a5d00;
+}
+
+
+.badge--game {
+    background: #e9fff7;
+    color: #097a63;
+}
+
+.skip {
+    position: absolute;
+    left: -9999px;
+}
+
+.skip:focus {
+    left: 1rem;
+    top: 1rem;
+    z-index: 1000;
+    background: #fff;
+    color: #000;
+    padding: .5rem .75rem;
+    border-radius: .5rem;
+    outline: 3px solid var(--focus);
+}
+
+.card {
+    background: var(--card);
+    border-radius: 18px;
+    box-shadow: var(--card-shadow);
+    padding: 1.25rem;
+}
+
+.two-col {
+    display: flex;
+    gap: 1.25rem;
+    align-items: flex-start;
+    background: var(--card);
+    border-radius: 18px;
+    box-shadow: var(--card-shadow);
+    padding: 1.25rem;
+}
+
+.two-col img {
+    max-width: 240px;
+    border-radius: 14px;
+    outline: 6px solid #ffffff;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, .10);
+}
+
+.two-col h2 {
+    margin-top: 0;
+}
+
+@media (max-width: 780px) {
+    .two-col {
+        flex-direction: column;
+    }
+}
+
+h2 {
+    font-size: clamp(1.2rem, 1.3rem + 1vw, 1.8rem);
+    margin: 0 0 .75rem 0;
+    position: relative;
+}
+
+h2::after {
+    content: "";
+    display: block;
+    width: 68px;
+    height: 6px;
+    margin-top: .35rem;
+    border-radius: 999px;
+    background: linear-gradient(90deg, var(--brand-2), var(--brand-3), var(--brand-4));
+}
